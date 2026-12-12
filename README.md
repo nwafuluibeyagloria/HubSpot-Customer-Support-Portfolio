@@ -1,0 +1,2 @@
+# HubSpot-Customer-Support-Portfolio
+A working HubSpot support environment for a fictional B2B SaaS company (**NexaFlow**). I set up ticketing, automation, SLAs, reply templates, macros, a knowledge base, a CSAT survey and a reporting dashboard, then documented what was built and what I would add next.
