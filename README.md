@@ -15,6 +15,7 @@ I configured everything below in a real HubSpot account, using a 14-day Professi
 
 |Area                                              |Status                   |Folder
 |------------------------------------------------  |--------------------     |---------------------  |
-|Contacts and companies                            |✅ Built live           | 
+|Contacts and companies                            |✅ Built live            |/crm-setup
+|Ticket pipeline and custom ticket properties      |✅ Built live            |/ticketing
 
 
