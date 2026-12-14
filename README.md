@@ -17,5 +17,6 @@ I configured everything below in a real HubSpot account, using a 14-day Professi
 |------------------------------------------------  |--------------------     |---------------------  |
 |Contacts and companies                            |✅ Built live            |/crm-setup
 |Ticket pipeline and custom ticket properties      |✅ Built live            |/ticketing
+|13 test tickets across realistic scenarios        |✅ Built live            |/ticketing
 
 
