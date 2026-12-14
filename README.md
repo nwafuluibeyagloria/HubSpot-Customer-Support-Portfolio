@@ -22,5 +22,16 @@ I configured everything below in a real HubSpot account, using a 14-day Professi
 |SLA goals by ticket priority                                   |✅ Built live          |sla                   |
 |5 reply templates                                              |✅ Built live          |templates             |
 |3 macros (Resolve and close, Escalate to L2 and log as bug)    |✅ Built live          |macros                |
+|Knowledge base (3 published articles)                          |✅ Built live          |knowledge-base        |
+|CSAT survey, sent automatically on ticket close                |✅ Built live          |feedback              |
+|Support dashboard (4 reports)                                  |✅ Built live          |reporting             |
+|Playbooks, live chat flows                                     |✅ Built live          |design-notes          |
 
+---
+
+Ticketing (✅ Built live)
+
+A dedicated NexaFlow Support pipeline with stages for new requests, in progress, awaiting customer response, escalated and closed. The custom ticket property Customer Tier (Starter, Growth, Enterprise, VIP) supports priority handling.
+
+Thirteen tickets cover billing questions, login problems, bugs, cancellation requests, a VIP outage and general how-to questions. Ticket names are deliberately written so some trigger automations and others do not, showing both paths.
 
