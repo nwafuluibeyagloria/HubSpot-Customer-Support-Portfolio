@@ -37,4 +37,4 @@ Thirteen tickets cover billing questions, login problems, bugs, cancellation req
 
 Ticket board pipeline NexaFlow                  | Ticket workflow
 :---------------------------------------:       |:----------------------------------------------:
-![](TicketBoardPipelineNexaFlow.png)            |![](
+![](TicketBoardPipelineNexaFlow.png)            |![](TicketWorkflow.png)
