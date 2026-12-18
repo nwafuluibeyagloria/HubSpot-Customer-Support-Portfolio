@@ -35,6 +35,6 @@ A dedicated NexaFlow Support pipeline with stages for new requests, in progress,
 
 Thirteen tickets cover billing questions, login problems, bugs, cancellation requests, a VIP outage and general how-to questions. Ticket names are deliberately written so some trigger automations and others do not, showing both paths.
 
-Ticket board pipeline NexaFlow             | Ticket workflow
-:---------------------------------------:  |:----------------------------------------------:
-![](
+Ticket board pipeline NexaFlow                  | Ticket workflow
+:---------------------------------------:       |:----------------------------------------------:
+![](TicketBoardPipelineNexaFlow.png)            |![](
