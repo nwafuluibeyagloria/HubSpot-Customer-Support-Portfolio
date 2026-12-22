@@ -51,11 +51,14 @@ Thirteen tickets cover billing questions, login problems, bugs, cancellation req
 |WF-04	|Cancellation Risk	    |Ticket name contains cancel or cancellation	     |Sets Priority to High, assigns an owner, creates a customer-contact task, notifies the owner|
 |WF-05	|Post-Resolution CSAT	 |Ticket status is Closed                          |	Sends the CSAT survey to the ticket's contact|
 
-Evidence that the automation did the work: HubSpot's property history for a VIP ticket shows Workflow changed its Priority: WF-02 VIP Fast-Track, with a timestamp. Screenshot in /workflows/screenshots.
+Evidence that the automation did the work: HubSpot's property history for a VIP ticket shows Workflow changed its Priority: WF-02 VIP Fast-Track, with a timestamp.
 
-Design decisions and limits:
+![](TicketWorkflow.png)
+
 
 Triggers use ticket name keywords for billing, bugs and cancellations because they are always present on the create form. Customer Tier is set after creation, so WF-02 triggers when it changes.
 All five workflows enrol only new tickets so test data stays clean.
+
+!
 
 
