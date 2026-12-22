@@ -13,21 +13,21 @@ I configured everything below in a real HubSpot account, using a 14-day Professi
 
 ## What's inside
 
-|Area                                                           |Status                 |Folder                |
-:------------------------------------------------               |--------------------   |--------------------- |
-|Contacts and companies                                         |✅ Built live          |crm-setup             |
-|Ticket pipeline and custom ticket properties                   |✅ Built live          |ticketing             |
-|13 test tickets across realistic scenarios                     |✅ Built live          |ticketing             |
-|5 automation workflows                                         |✅ Built live          |workflows             |
-|SLA goals by ticket priority                                   |✅ Built live          |SLA                   |
-|5 reply templates                                              |✅ Built live          |templates             |
-|3 macros (Resolve and close, Escalate to L2 and log as bug)    |✅ Built live          |macros                |
-|Knowledge base (3 published articles)                          |✅ Built live          |knowledge-base        |
-|CSAT survey, sent automatically on ticket close                |✅ Built live          |feedback              |
-|Support dashboard (4 reports)                                  |✅ Built live          |reporting             |
-|NPS survey and feedback recovery process                       |Designed                |feedback              |
-|Playbooks, live chat flows                                     |Designed                |design-notes          |
-|Standard operating procedures                                  |Designed
+|Area                                                           |Status                    |Folder                   |
+|:------------------------------------------------:             |:--------------------:    |:---------------------:  |
+|Contacts and companies                                         |✅ Built live            |crm-setup                 |
+|Ticket pipeline and custom ticket properties                   |✅ Built live            |ticketing                 |
+|13 test tickets across realistic scenarios                     |✅ Built live            |ticketing                 |
+|5 automation workflows                                         |✅ Built live            |workflows                 |
+|SLA goals by ticket priority                                   |✅ Built live            |SLA                       |  
+|5 reply templates                                              |✅ Built live            |templates                 |  
+|3 macros (Resolve and close, Escalate to L2 and log as bug)    |✅ Built live            |macros                    |    
+|Knowledge base (3 published articles)                          |✅ Built live            |knowledge-base            |  
+|CSAT survey, sent automatically on ticket close                |✅ Built live            |feedback                  |  
+|Support dashboard (4 reports)                                  |✅ Built live            |reporting                 |  
+|NPS survey and feedback recovery process                       |Designed                  |feedback                  |   
+|Playbooks, live chat flows                                     |Designed                  |design-notes              |  
+|Standard operating procedures                                  |Designed                  |sops                      |
 ---
 
 Ticketing (✅ Built live)
