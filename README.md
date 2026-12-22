@@ -30,12 +30,25 @@ I configured everything below in a real HubSpot account, using a 14-day Professi
 |Standard operating procedures                                  |Designed                  |sops                      |
 ---
 
-Ticketing (✅ Built live)
+Ticketing ✅ Built live
 
 A dedicated NexaFlow Support pipeline with stages for new requests, in progress, awaiting customer response, escalated and closed. The custom ticket property Customer Tier (Starter, Growth, Enterprise, VIP) supports priority handling.
 
 Thirteen tickets cover billing questions, login problems, bugs, cancellation requests, a VIP outage and general how-to questions. Ticket names are deliberately written so some trigger automations and others do not, showing both paths.
 
-Ticket board pipeline NexaFlow                  | Ticket workflow
-:---------------------------------------:       |:----------------------------------------------:
-![](TicketBoardPipelineNexaFlow.png)            |![](TicketWorkflow.png)
+### Ticket board pipeline NexaFlow 
+
+![](TicketBoardPipelineNexaFlow.png)    
+
+---
+Workflows ✅ Built live
+
+|ID	                  |Name                     |Trigger                               |Whhat it does                       |
+|:-----------------:  |:------------------:     |:---------------------------------:   |:---------------------------------- |
+|WF-01	               |Route Billing Tickets    |Ticket name contains billing, invoice or paymeny |Sets Priority to High, assigns an owner, creates a follow-up task, notifies the owner|
+WF-02	VIP Fast-Track	Customer Tier is VIP	Sets Priority to High, assigns an owner, creates a 30-minute response task, notifies the owner
+WF-03	Route Bug Reports	Ticket name contains bug, error, broken or crash	Sets Priority to High, assigns an owner, creates a reproduce-and-log task, notifies the owner
+WF-04	Cancellation Risk	Ticket name contains cancel or cancellation	Sets Priority to High, assigns an owner, creates a customer-contact task, notifies the owner
+WF-05	Post-Resolution CSAT	Ticket status is Closed	Sends the CSAT survey to the ticket's contact
+
+
