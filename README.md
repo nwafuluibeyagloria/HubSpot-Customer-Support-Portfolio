@@ -24,9 +24,9 @@ I configured everything below in a real HubSpot account, using a 14-day Professi
 |3 macros (Resolve and close, Escalate to L2 and log as bug)    |✅ Built live            |macros                    |    
 |Knowledge base (3 published articles)                          |✅ Built live            |knowledge-base            |  
 |CSAT survey, sent automatically on ticket close                |✅ Built live            |feedback                  |  
-|Support dashboard (4 reports)                                  |✅ Built live            |reporting                 |  
-|NPS survey and feedback recovery process                       |Designed                  |feedback                  |   
-|Playbooks, live chat flows                                     |Designed                  |design-notes              |  
+|Support dashboard (4 reports)                                  |✅ Built live            |reporting                 | 
+|Playbooks, live chat flows                                     |✅ Built live            |playbook                  |
+|NPS survey and feedback recovery process                       |Designed                  |feedback                  |       
 |Standard operating procedures                                  |Designed                  |sops                      |
 ---
 
