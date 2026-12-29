@@ -51,7 +51,7 @@ Thirteen tickets cover billing questions, login problems, bugs, cancellation req
 |WF-04	|Cancellation Risk	    |Ticket name contains cancel or cancellation	     |Sets Priority to High, assigns an owner, creates a customer-contact task, notifies the owner|
 |WF-05	|Post-Resolution CSAT	 |Ticket status is Closed                          |	Sends the CSAT survey to the ticket's contact|
 
-Evidence that the automation did the work: HubSpot's property history for a VIP ticket shows Workflow changed its Priority: WF-02 VIP Fast-Track, with a timestamp.
+Evidence that the automation did the work: HubSpot's property history for a VIP ticket shows the Workflow changed its Priority to WF-02 VIP Fast-Track, with a timestamp.
 
 ![](TicketWorkflow.png)
 
@@ -63,5 +63,15 @@ All five workflows enrol only new tickets so test data stays clean.
 |:------------------------------------------:       |:--------------------------------------------:        |
 |![](Automationboard.png)                           |![](AutomationWorkflow.png)
 
+---
+### SLA ✅ Built live
 
+SLA goals keyed on ticket Priority, with the timer paused while the ticket is in Awaiting Customer Response.
+
+|Priority	             |First reply	            |Next reply	                 |Time to close               |
+|:------------------:  |:-----------------:     |:-----------------------:   |:------------------------:       
+|Urgent                |	15 minutes	            |1 hour	                     |2 hours
+|High	                 |30 minutes	             |2 hours	                    |4 hours
+|Medium	               |4 hours	                |8 hours	                    |1 day
+|Low	                  |8 hours	                |1 day	                      |2 days
 
