@@ -75,3 +75,4 @@ SLA goals keyed on ticket Priority, with the timer paused while the ticket is in
 |Medium	               |4 hours	                |8 hours	                    |1 day
 |Low	                  |8 hours	                |1 day	                      |2 days
 
+![](SLAs&Pausingrule.png)
