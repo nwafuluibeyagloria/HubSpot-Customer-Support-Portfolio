@@ -59,7 +59,7 @@ Evidence that the automation did the work: HubSpot's property history for a VIP 
 Triggers use ticket name keywords for billing, bugs and cancellations because they are always present on the create form. Customer Tier is set after creation, so WF-02 triggers when it changes.
 All five workflows enrol only new tickets so test data stays clean.
 
-|Automation board                                   |Automation workflow                                   |
+|Automation                                         |Workflow                                              |
 |:------------------------------------------:       |:--------------------------------------------:        |
 |![](Automationboard.png)                           |![](AutomationWorkflow.png)
 
