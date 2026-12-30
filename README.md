@@ -81,11 +81,14 @@ Not done: timers run 24/7. A production setup would use business hours.
 
 ### Templates and macros ✅ Built live
 
-Templates: Acknowledgement, Login help, Billing query, Bug received, Resolved. Each uses the contact's first name as a personalisation token.
+#### Templates 
+Acknowledgement, Login help, Billing query, Bug received, Resolved. Each uses the contact's first name as a personalisation token.
 
-![](
+![](MessageTemplete.png)
 
-Macros (2):
+![](MessageTemplatePreview.png)
 
-Resolve and close: sends the Resolved template and sets the ticket to Closed. Closing also triggers the CSAT survey (WF-05), so one click completes the support cycle.
-Escalate to L2: sets Priority to Urgent, status to Escalated and sends a customer message explaining a specialist is taking over.
+#### Macros 
+
+- Resolve and close: sends the Resolved template and sets the ticket to Closed. Closing also triggers the CSAT survey (WF-05), so one click completes the support cycle.
+- Escalate to L2: sets Priority to Urgent, status to Escalated and sends a customer message explaining that a specialist is taking over.
