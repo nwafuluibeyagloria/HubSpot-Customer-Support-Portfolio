@@ -92,3 +92,7 @@ Acknowledgement, Login help, Billing query, Bug received, Resolved. Each uses th
 
 - Resolve and close: sends the Resolved template and sets the ticket to Closed. Closing also triggers the CSAT survey (WF-05), so one click completes the support cycle.
 - Escalate to L2: sets Priority to Urgent, status to Escalated and sends a customer message explaining that a specialist is taking over.
+
+![](MacrosRule.png)
+
+![](MacrosTemplete.png)
