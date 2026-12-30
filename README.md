@@ -64,7 +64,7 @@ All five workflows enrol only new tickets so test data stays clean.
 |![](Automationboard.png)                           |![](AutomationWorkflow.png)
 
 ---
-### SLA ✅ Built live
+### SLA & Pausing rule ✅ Built live
 
 SLA goals keyed on ticket Priority, with the timer paused while the ticket is in Awaiting Customer Response.
 
