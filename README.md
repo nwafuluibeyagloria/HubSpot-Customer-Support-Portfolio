@@ -96,3 +96,13 @@ Acknowledgement, Login help, Billing query, Bug received, Resolved. Each uses th
 ![](MacrosRule.png)
 
 ![](MacrosTemplete.png)
+
+---
+
+### Knowledge base ✅ Built live
+
+A NexaFlow Help Centre with three published articles written in plain language with step-by-step instructions.
+
+- I can't log in to my account
+- How does billing work, and where can I find my invoices?
+- How do I report a bug so it gets fixed quickly?
